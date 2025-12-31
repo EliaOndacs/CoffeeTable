@@ -1,0 +1,145 @@
+/* =========================
+   Home Page Layout
+   ========================= */
+
+.home {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 90px 25px 40px; /* accounts for fixed header */
+  color: #b5d8ff;
+  font-family: "Nova Mono", monospace;
+}
+
+/* =========================
+   Glass Cards (reuse theme)
+   ========================= */
+
+.glass-card {
+  background: rgba(24, 25, 35, 0.25);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+
+  box-shadow: 0 0 15px rgba(0, 217, 255, 0.15),
+    inset 0 0 20px rgba(255, 255, 255, 0.03);
+}
+
+/* =========================
+   Hero Section
+   ========================= */
+
+.hero {
+  padding: 3rem 2rem;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.hero h2 {
+  font-family: "Nova Mono", monospace;
+  font-size: 2.6rem;
+  color: #ffffff;
+
+  text-shadow: 0 0 5px #00d9ff, 0 0 15px #0051ff;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: 1.5rem auto 2.5rem;
+  font-size: 1.3rem;
+  opacity: 0.85;
+}
+
+/* =========================
+   Hero Buttons
+   ========================= */
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+  padding: 0.6rem 1.6rem;
+  border-radius: 12px;
+  font-family: "Nova Mono", monospace;
+  font-size: 1.4rem;
+  text-decoration: none;
+  letter-spacing: 1px;
+  transition: all 0.25s ease;
+}
+
+/* Primary CTA */
+.primary-btn {
+  background: rgba(0, 204, 255, 0.9);
+  color: #000;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+}
+
+.primary-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.7);
+}
+
+/* Secondary CTA */
+.secondary-btn {
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.secondary-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+  text-shadow: 0 0 10px #00d9ff;
+}
+
+/* =========================
+   Features Grid
+   ========================= */
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.8rem;
+}
+
+.feature {
+  padding: 1.8rem;
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.feature:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 20px rgba(0, 217, 255, 0.25),
+    inset 0 0 20px rgba(255, 255, 255, 0.05);
+}
+
+.feature h3 {
+  font-family: "Nova Mono", monospace;
+  font-size: 1.6rem;
+  color: #ffffff;
+  margin-bottom: 0.6rem;
+
+  text-shadow: 0 0 6px #00d9ff, 0 0 14px #0051ff;
+}
+
+.feature p {
+  font-size: 1.1rem;
+  opacity: 0.85;
+}
+
+/* =========================
+   Footer Note
+   ========================= */
+
+.footer-note {
+  margin-top: 3.5rem;
+  text-align: center;
+  font-size: 1rem;
+  opacity: 0.6;
+  letter-spacing: 1px;
+}

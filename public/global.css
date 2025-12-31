@@ -1,0 +1,213 @@
+.patrick-hand-regular {
+  font-family: "Patrick Hand", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.vt323-regular {
+  font-family: "Nova Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.glass-header {
+  position: fixed; /* stay fixed at the top */
+  top: 0;
+  left: 0;
+  width: 100vw; /* full viewport width */
+  height: 69px; /* adjust as needed */
+  display: flex;
+  align-items: center; /* vertical centering */
+  justify-content: space-between; /* horizontal centering */
+
+  background: rgba(24, 25, 35, 0.1); /* semi-transparent */
+  backdrop-filter: blur(10px); /* frosted glass effect */
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2); /* subtle separator */
+
+  padding: 0 30px;
+  color: #fff;
+  font-family: "Nova Mono", monospace;
+  font-size: xx-large;
+
+  z-index: 1000; /* make sure it stays above content */
+  box-sizing: border-box; /* ensure padding doesn’t break width */
+  transition: transform 0.3s ease, backdrop-filter 0.3s ease;
+}
+
+main {
+  margin-top: 69px;
+}
+
+.glass-header:hover {
+  backdrop-filter: blur(20px);
+}
+
+.app-title {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: xx-large;
+  letter-spacing: 1px;
+
+  text-shadow: 0 0 5px #00d9ff, 0 0 10px #d0eaff, 0 0 20px #0051ff;
+
+  transition: transform 0.2s ease, text-shadow 0.2s ease;
+}
+
+.app-title:hover {
+  transform: translateY(-1px);
+  text-shadow: 0 0 8px #00eaff, 0 0 16px #d0eaff, 0 0 30px #ffffff;
+}
+
+.app-title h1 {
+  margin: 0; /* 🔥 prevents header height issues */
+  font-size: inherit;
+  font-weight: 400;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.link {
+  color: #ffffff;
+  text-shadow: 0 0 5px #00d9ff, /* faint blue glow */ 0 0 10px #d0eaff,
+    /* lighter blue glow */ 0 0 20px #0051ff; /* white highlight */
+}
+
+body {
+  background-color: #181923;
+  padding: 25px 25px;
+}
+
+.frame {
+  border: 2px solid #fff;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.normal-text {
+  font-family: "Nova Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  color: #b5d8ff;
+  font-size: x-large;
+}
+
+.heading {
+  font-family: "Nova Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  color: #fff;
+  font-size: xx-large;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+/* Hover effect for all text */
+.heading:hover {
+  color: #ffffff; /* text becomes white */
+  text-shadow: 0 0 5px #a0cfff, /* faint blue glow */ 0 0 10px #d0eaff,
+    /* lighter blue glow */ 0 0 20px #ffffff; /* white highlight */
+
+  cursor: pointer;
+}
+.tab-container {
+  width: 600px;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.tab-headers {
+  display: flex;
+  position: relative;
+  /* border-bottom: 1px solid #444; */
+}
+
+.tab-headers button {
+  flex: 1;
+  padding: 15px 0;
+  background: none;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  font-size: xx-large;
+  color: #999; /* gray labels */
+  font-family: "Nova Mono", monospace;
+  transition: color 0.3s;
+  position: relative;
+}
+
+.tab-headers button.active {
+  color: #fff; /* active label white */
+  text-shadow: 0 0 5px #a0cfff, /* faint blue glow */ 0 0 10px #d0eaff,
+    /* lighter blue glow */ 0 0 20px #ffffff; /* white highlight */
+
+  cursor: pointer;
+}
+
+.tab-headers button:hover {
+  color: #ddd; /* hover slightly lighter */
+}
+
+/* Sliding underline under active tab */
+.tab-underline {
+  position: absolute;
+  bottom: 0;
+  left: 12.5%;
+  height: 3px;
+  max-width: 50px; /* short width */
+  background: rgba(255, 255, 255, 0.5); /* faint transparent white */
+  border-radius: 0px;
+  transition: transform 0.3s ease, width 0.3s ease;
+}
+
+/* Tab content */
+.tab-content {
+  display: none;
+  padding: 20px;
+  animation: fadeIn 1s ease forwards;
+  color: #b5d8ff; /* normal text color */
+  /* background-color: rgba(0, 0, 0, 0.1); */
+  border-radius: 10px;
+  font-family: "Nova Mono", monospace;
+  justify-content: last baseline;
+  left: 20vw;
+  right: 20vw;
+  margin: 30px;
+
+  /* justify-items: center; */
+  /* justify-self: center; */
+}
+
+.tab-content.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(1.1);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.editor {
+  background: rgba(100, 100, 100, 0.149);
+  font-family: "Nova Mono", monospace;
+  color: #b5d8ff;
+  font-size: xx-large;
+  border: none;
+  border-radius: 15px;
+
+  width: 90vw; /* main horizontal area */
+  height: 63vh; /* main vertical area */
+
+  min-width: 600px; /* prevents tiny editor */
+  min-height: 400px; /* prevents cramped feel */
+
+  resize: none;
+}
